@@ -11,8 +11,8 @@ To manually refresh the database, select the "Download Trig Database" option
 from the main menu.
 
 
-![http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_01_MenuOption.png](http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_01_MenuOption.png)
-![http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_02_Page.png](http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_02_Page.png)
+![01_MenuOption](https://github.com/TrigpointingUK/trigpointinguk/wiki/images/DownloadDatabase_01_MenuOption.png)
+![02_Page](https://github.com/TrigpointingUK/trigpointinguk/wiki/images/DownloadDatabase_02_Page.png)
 
-![http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_03_InProgress.png](http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_03_InProgress.png)
-![http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_04_Done.png](http://trigpointinguk.googlecode.com/svn/wiki/img/DownloadDatabase_04_Done.png)
+![03_InProgress](https://github.com/TrigpointingUK/trigpointinguk/wiki/images/DownloadDatabase_03_InProgress.png)
+![04_Done](https://github.com/TrigpointingUK/trigpointinguk/wiki/images/DownloadDatabase_04_Done.png)
